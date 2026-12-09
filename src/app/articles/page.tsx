@@ -3483,11 +3483,9 @@ export const articles = [
     content:
       "Few sensory experiences are as closely tied to memory and emotion as smell. Hotels pipe signature scents through lobbies, toy makers build a smell into modeling dough and fragrance houses spend years perfecting a single accord. ",
   },
-   {
-    metaTitle:
-      "Can a Trademark Be Inherited?",
-    metaDescription:
-      "Can a Trademark Be Inherited?",
+  {
+    metaTitle: "Can a Trademark Be Inherited?",
+    metaDescription: "Can a Trademark Be Inherited?",
     metakewword: [
       "Trademark Monitoring False Positives",
       "Trademark Watch Screening",
@@ -3498,8 +3496,7 @@ export const articles = [
     createdAt: new Date("2026-08-17"),
     slug: "can-a-trademark-be-inherited",
     filepath: "/images/Can a Trademark Be Inherited.jpg",
-    heading:
-      "Can a Trademark Be Inherited?",
+    heading: "Can a Trademark Be Inherited?",
     content:
       "When the founder of a business dies, the family often inherits the house, the bank accounts and the equipment. What is easily overlooked is the brand. The name, logo or slogan that customers recognise may be the most valuable asset of all.",
   },
@@ -3527,8 +3524,8 @@ export const articles = [
     metaTitle:
       "Trademark Rights in AI Training Data: Can Brand Owners Control How Their Marks Are Used?",
     metaDescription:
-        "Trademark Protection in Bankruptcy: What Happens to Brand Rights When a Business Fails?",
-      metakewword: [
+      "Trademark Protection in Bankruptcy: What Happens to Brand Rights When a Business Fails?",
+    metakewword: [
       "Trademark Monitoring False Positives",
       "Trademark Watch Screening",
       "Trademark Alert Triage",
@@ -3543,12 +3540,12 @@ export const articles = [
     content:
       "Brand owners generally cannot use trademark law alone to stop the mere ingestion of their marks into an AI training dataset.",
   },
-   {
+  {
     metaTitle:
       "Trademark Protection for Celebrity Endorsements: Managing Brand Rights and Commercial Identity",
     metaDescription:
-        "Trademark Protection for Celebrity Endorsements: Managing Brand Rights and Commercial Identity",
-      metakewword: [
+      "Trademark Protection for Celebrity Endorsements: Managing Brand Rights and Commercial Identity",
+    metakewword: [
       "Trademark Monitoring False Positives",
       "Trademark Watch Screening",
       "Trademark Alert Triage",
@@ -3567,8 +3564,8 @@ export const articles = [
     metaTitle:
       "Trademark Security Interests: Using Brand Assets as Collateral in Business Financing",
     metaDescription:
-        "Trademark Security Interests: Using Brand Assets as Collateral in Business Financing",
-      metakewword: [
+      "Trademark Security Interests: Using Brand Assets as Collateral in Business Financing",
+    metakewword: [
       "Trademark Monitoring False Positives",
       "Trademark Watch Screening",
       "Trademark Alert Triage",
@@ -3587,8 +3584,8 @@ export const articles = [
     metaTitle:
       "Trademark Protection for Indigenous Names and Cultural Heritage",
     metaDescription:
-        "Trademark Protection for Indigenous Names and Cultural Heritage",
-      metakewword: [
+      "Trademark Protection for Indigenous Names and Cultural Heritage",
+    metakewword: [
       "Trademark Monitoring False Positives",
       "Trademark Watch Screening",
       "Trademark Alert Triage",
@@ -3598,8 +3595,7 @@ export const articles = [
     createdAt: new Date("2026-08-17"),
     slug: "trademark-protection-for-indigenous-names-and-cultural-heritage",
     filepath: "/images/S2_Trademark Protection for Indigenous.jpg",
-    heading:
-      "Trademark Protection for Indigenous Names and Cultural Heritage",
+    heading: "Trademark Protection for Indigenous Names and Cultural Heritage",
     content:
       "Indigenous names, words, symbols, designs and place names carry spiritual, historical and social meaning for the communities that created them. For businesses they can also be attractive branding assets, evoking authenticity, heritage or connection to land. ",
   },
@@ -3607,8 +3603,8 @@ export const articles = [
     metaTitle:
       "Can You Trademark a Name That Is Already Used by Another Business?",
     metaDescription:
-        "Can You Trademark a Name That Is Already Used by Another Business?",
-      metakewword: [
+      "Can You Trademark a Name That Is Already Used by Another Business?",
+    metakewword: [
       "Trademark Monitoring False Positives",
       "Trademark Watch Screening",
       "Trademark Alert Triage",
@@ -3617,7 +3613,8 @@ export const articles = [
     status: true,
     createdAt: new Date("2026-08-17"),
     slug: "can-you-trademark-a-name-that-is-already-used-by-another-business",
-    filepath: "/images/S2_Can You Trademark a Name That Is Already Used by Another Business.jpg",
+    filepath:
+      "/images/S2_Can You Trademark a Name That Is Already Used by Another Business.jpg",
     heading:
       "Can You Trademark a Name That Is Already Used by Another Business?",
     content:
@@ -3627,8 +3624,8 @@ export const articles = [
     metaTitle:
       "Trademark Search for Similar Business Names: How to Evaluate Competing Brands",
     metaDescription:
-        "Trademark Search for Similar Business Names: How to Evaluate Competing Brands",
-      metakewword: [
+      "Trademark Search for Similar Business Names: How to Evaluate Competing Brands",
+    metakewword: [
       "Trademark Monitoring False Positives",
       "Trademark Watch Screening",
       "Trademark Alert Triage",
@@ -3642,6 +3639,26 @@ export const articles = [
       "Trademark Search for Similar Business Names: How to Evaluate Competing Brands",
     content:
       "When searching for a trademark, it's important to consider not just the exact name, but also similar names that could cause confusion among consumers. This involves evaluating the distinctiveness of the mark and its potential for dilution or tarnishment. ",
+  },
+  {
+    metaTitle:
+      "How to Assess Trademark Risk Before Investing in Brand Identity and Packaging",
+    metaDescription:
+      "How to Assess Trademark Risk Before Investing in Brand Identity and Packaging",
+    metakewword: [
+      "Trademark Monitoring False Positives",
+      "Trademark Watch Screening",
+      "Trademark Alert Triage",
+      "Trademark Monitoring Workflow",
+    ],
+    status: true,
+    createdAt: new Date("2026-08-17"),
+    slug: "how-to-assess-trademark-risk-before-investing-in-brand-identity-and-packaging",
+    filepath: "/images/S2_How to Assess Trademark Risk Before Investing in Brand.jpg",
+    heading:
+      "How to Assess Trademark Risk Before Investing in Brand Identity and Packaging",
+    content:
+      "Brand identity and packaging are among the most expensive and least reversible investments a consumer-facing business makes. Naming consultants, logo design, packaging design, tooling and printing, photography, website build-out, domain registration, inventory and launch marketing all assume that the name and look can be used. ",
   },
 ];
 
