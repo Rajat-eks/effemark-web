@@ -22,7 +22,7 @@ const page: React.FC<PageProps> = () => {
     <main className="flex flex-col md:flex-row p-4 sm:p-6 md:p-14 gap-5">
       <section className="w-full md:w-[65%] space-y-5">
         <Image
-          src="/images/S1_Trademark Search for Abbreviations, Acronyms and Initial.jpg"
+          src="/images/S1_Trademark Search for Abbreviations, Acronyms and Initial copy.jpg"
           alt="Trademark search for abbreviations, acronyms and initial-based brand names"
           width={300}
           height={300}

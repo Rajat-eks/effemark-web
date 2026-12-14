@@ -3715,7 +3715,7 @@ export const articles = [
     status: true,
     createdAt: new Date("2026-08-17"),
     slug: "trademark-search-for-abbreviations-acronyms-and-initial-based-brand-names",
-    filepath: "/images/S1_Trademark Search for Abbreviations, Acronyms and Initial.jpg",
+    filepath: "/images/S1_Trademark Search for Abbreviations, Acronyms and Initial copy.jpg",
     heading:
       "Trademark Search for Abbreviations, Acronyms and Initial-Based Brand Names",
     content:
